@@ -1,0 +1,6 @@
+{
+  "name": "IBADAT ISLAM",
+  "description": "IBADAT ISLAM (عبادة الإسلام) – Your Daily Islamic Companion featuring Quran with Urdu translation, accurate Namaz timings for Rajasthan & India, background Adhan alerts, real sensor Qibla compass, Digital Tasbeeh, and Hijri calendar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
